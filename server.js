@@ -29,3 +29,7 @@ app.use("/tracking", tracking);
 app.listen(4000, () => {
   console.log("Server berjalan di http://localhost:4000");
 });
+
+app.use("/api/auth", authRoutes);
+
+app.listen(3000, () => console.log("Server running at http://localhost:3000"));
